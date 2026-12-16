@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://endearing-profiterole-ee2759.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-4f46e5?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.anjulanadeeshan.me"><img src="https://img.shields.io/badge/Portfolio-anjulanadeeshan.me-4f46e5?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
   <img src="https://komarev.com/ghpvc/?username=anjulanadeeshan&style=for-the-badge&color=06b6d4&label=Profile+Views" alt="Profile views" />
   <img src="https://img.shields.io/badge/Based%20in-Gampaha%2C%20Sri%20Lanka-0f172a?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 </p>
