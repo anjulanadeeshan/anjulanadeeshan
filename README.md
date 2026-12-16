@@ -91,16 +91,12 @@ const anjula = {
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=anjulanadeeshan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=6366f1&icon_color=06b6d4&include_all_commits=true&count_private=true" alt="GitHub stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=anjulanadeeshan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=6366f1&icon_color=06b6d4" alt="GitHub stats" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=anjulanadeeshan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=6366f1&langs_count=8" alt="Top languages" />
 </p>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=anjulanadeeshan&theme=tokyonight&hide_border=true&background=0f172a&ring=6366f1&fire=06b6d4&currStreakLabel=6366f1" alt="GitHub streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anjulanadeeshan&bg_color=0f172a&color=a5b4fc&line=6366f1&point=06b6d4&area=true&hide_border=true&custom_title=Contribution%20Graph" alt="Activity graph" />
 </p>
 
 ---
