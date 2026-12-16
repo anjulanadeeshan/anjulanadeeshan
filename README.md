@@ -101,26 +101,10 @@ const anjula = {
 
 ---
 
-## 🐍 Contribution Snake
+## 🟪 Contribution Graph
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anjulanadeeshan/anjulanadeeshan/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/anjulanadeeshan/anjulanadeeshan/output/github-contribution-grid-snake.svg" />
-  </picture>
-</p>
-
----
-
-## 🤝 Let's Connect
-
-<p align="center">
-  <a href="https://endearing-profiterole-ee2759.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-4f46e5?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-  <a href="https://github.com/anjulanadeeshan"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <!-- Add your own links below, e.g.:
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:YOUR@EMAIL.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  -->
+  <img width="100%" src="https://ghchart.rshah.org/6366f1/anjulanadeeshan" alt="Contribution graph" />
 </p>
 
 <p align="center">
