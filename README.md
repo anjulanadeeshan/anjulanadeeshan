@@ -43,9 +43,31 @@ const anjula = {
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,php,html,css,react,nextjs,tailwind&perline=8" alt="Languages & Frontend" /><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,laravel,mysql,postgres,mongodb,prisma&perline=8" alt="Backend & Databases" /><br/>
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,linux,git,github,vercel,netlify,figma&perline=8" alt="DevOps & Tools" />
+  <img src="https://skillicons.dev/icons?i=js" width="48" alt="JavaScript" title="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=ts" width="48" alt="TypeScript" title="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=php" width="48" alt="PHP" title="PHP" />
+  <img src="https://skillicons.dev/icons?i=html" width="48" alt="HTML5" title="HTML5" />
+  <img src="https://skillicons.dev/icons?i=css" width="48" alt="CSS3" title="CSS3" />
+  <img src="https://skillicons.dev/icons?i=react" width="48" alt="React" title="React" />
+  <img src="https://skillicons.dev/icons?i=nextjs" width="48" alt="Next.js" title="Next.js" />
+  <img src="https://skillicons.dev/icons?i=tailwind" width="48" alt="Tailwind CSS" title="Tailwind CSS" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=nodejs" width="48" alt="Node.js" title="Node.js" />
+  <img src="https://skillicons.dev/icons?i=express" width="48" alt="Express.js" title="Express.js" />
+  <img src="https://skillicons.dev/icons?i=laravel" width="48" alt="Laravel" title="Laravel" />
+  <img src="https://skillicons.dev/icons?i=mysql" width="48" alt="MySQL" title="MySQL" />
+  <img src="https://skillicons.dev/icons?i=postgres" width="48" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=mongodb" width="48" alt="MongoDB" title="MongoDB" />
+  <img src="https://skillicons.dev/icons?i=prisma" width="48" alt="Prisma" title="Prisma" />
+  <br/>
+  <img src="https://skillicons.dev/icons?i=docker" width="48" alt="Docker" title="Docker" />
+  <img src="https://skillicons.dev/icons?i=githubactions" width="48" alt="GitHub Actions" title="GitHub Actions" />
+  <img src="https://skillicons.dev/icons?i=linux" width="48" alt="Linux" title="Linux" />
+  <img src="https://skillicons.dev/icons?i=git" width="48" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=github" width="48" alt="GitHub" title="GitHub" />
+  <img src="https://skillicons.dev/icons?i=vercel" width="48" alt="Vercel" title="Vercel" />
+  <img src="https://skillicons.dev/icons?i=netlify" width="48" alt="Netlify" title="Netlify" />
+  <img src="https://skillicons.dev/icons?i=figma" width="48" alt="Figma" title="Figma" />
 </p>
 
 ---
