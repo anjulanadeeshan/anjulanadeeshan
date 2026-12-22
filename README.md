@@ -14,11 +14,6 @@
   <img src="https://komarev.com/ghpvc/?username=anjulanadeeshan&style=flat-square&color=4f46e5&label=Profile+views" alt="Profile views" />
 </p>
 
-- 🔭 Building **production-style full-stack apps** — from responsive UIs to secure APIs and admin dashboards
-- 🌱 Leveling up in **DevOps, CI/CD and cloud deployments**
-- 🤝 Leading the **IEEE Computer Society** student chapter as Chairperson
-- 💬 Ask me about **React, Next.js, Node.js, Laravel** or **team collaboration on GitHub**
-
 ---
 
 ## 🛠️ Tech Stack
