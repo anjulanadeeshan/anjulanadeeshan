@@ -1,13 +1,13 @@
 <!-- ===================== HEADER (images drawn by scripts/build.py) ===================== -->
 <p align="center">
-  <picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" /><img src="assets/hero-dark.svg" width="100%" alt="Hi, I'm Anjula Nadeeshan, Full-Stack Developer and DevOps Enthusiast. Computer Science undergraduate from Gampaha, Sri Lanka. Frontend: React, Next.js, TypeScript, Tailwind CSS. Backend: Node.js, Express, Laravel, PHP. DevOps: Docker, GitHub Actions, Linux, Netlify, Vercel. IEEE Computer Society Chairperson. Building SyncFlow and Loomora. Portrait drawn with text characters." /></picture>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/profile-light.svg" /><img src="assets/profile-dark.svg" width="100%" alt="Hi, I'm Anjula Nadeeshan, Full-Stack Developer and DevOps Enthusiast. Computer Science undergraduate from Gampaha, Sri Lanka. Frontend: React, Next.js, TypeScript, Tailwind CSS. Backend: Node.js, Express, Laravel, PHP. DevOps: Docker, GitHub Actions, Linux, Netlify, Vercel. IEEE Computer Society Chairperson. Building SyncFlow and Loomora. Portrait drawn with text characters." /></picture>
 </p>
 
 <p align="center">
-  <a href="https://www.anjulanadeeshan.me"><picture><source media="(prefers-color-scheme: light)" srcset="assets/button-portfolio-light.svg" /><img src="assets/button-portfolio-dark.svg" height="42" alt="View portfolio" /></picture></a>&nbsp;
-  <a href="https://anjulanadeeshan.me/cv/Anjula-Nadeeshan-CV.pdf"><picture><source media="(prefers-color-scheme: light)" srcset="assets/button-cv-light.svg" /><img src="assets/button-cv-dark.svg" height="42" alt="Download CV" /></picture></a>&nbsp;
-  <a href="https://linkedin.com/in/anjulanadeeshan"><picture><source media="(prefers-color-scheme: light)" srcset="assets/button-linkedin-light.svg" /><img src="assets/button-linkedin-dark.svg" height="42" alt="LinkedIn" /></picture></a>&nbsp;
-  <a href="mailto:anjulanadeeshan2002@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/button-email-light.svg" /><img src="assets/button-email-dark.svg" height="42" alt="Email" /></picture></a>
+  <a href="https://www.anjulanadeeshan.me"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-portfolio-light.svg" /><img src="assets/link-portfolio-dark.svg" height="42" alt="View portfolio" /></picture></a>&nbsp;
+  <a href="https://anjulanadeeshan.me/cv/Anjula-Nadeeshan-CV.pdf"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-cv-light.svg" /><img src="assets/link-cv-dark.svg" height="42" alt="Download CV" /></picture></a>&nbsp;
+  <a href="https://linkedin.com/in/anjulanadeeshan"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-linkedin-light.svg" /><img src="assets/link-linkedin-dark.svg" height="42" alt="LinkedIn" /></picture></a>&nbsp;
+  <a href="mailto:anjulanadeeshan2002@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/link-email-light.svg" /><img src="assets/link-email-dark.svg" height="42" alt="Email" /></picture></a>
 </p>
 
 <p align="center">

@@ -199,11 +199,11 @@ def button(label, primary=False):
 
 
 images = {
-    "hero": hero,
-    "button-portfolio": button("View portfolio", True),
-    "button-cv": button("Download CV"),
-    "button-linkedin": button("LinkedIn"),
-    "button-email": button("Email"),
+    "profile": hero,
+    "link-portfolio": button("View portfolio", True),
+    "link-cv": button("Download CV"),
+    "link-linkedin": button("LinkedIn"),
+    "link-email": button("Email"),
 }
 OUT.mkdir(exist_ok=True)
 for name, draw in images.items():
