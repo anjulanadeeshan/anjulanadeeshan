@@ -4,10 +4,8 @@
     python scripts/build.py
 
 Edit the text below and run it again. All text becomes vector paths, because GitHub does not load
-fonts or bitmaps inside SVG images. scripts/data/portrait.json comes from the portfolio's
-lib/ascii-portrait.ts and lib/ascii-colors.ts.
+fonts or bitmaps inside SVG images.
 """
-import json
 from pathlib import Path
 
 from fontTools.pens.svgPathPen import SVGPathPen
@@ -98,7 +96,7 @@ def text(font, s, size, x, y, fill, anchor="start"):
 # ---------- Sheets ----------
 
 
-def sheet(t, height, body, label, defs="", style=""):
+def sheet(t, height, body, label, defs=""):
     """A blueprint sheet: a fine grid with a stronger line every five cells, fading out downwards."""
     left = W / 2 % 24
     fine = "".join(f"M{num(x)} 0V{height}" for x in frange(left, W, 24)) + "".join(f"M0 {y}H{W}" for y in range(24, height, 24))
@@ -106,7 +104,7 @@ def sheet(t, height, body, label, defs="", style=""):
     return (
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {height}" width="{W}" height="{height}" role="img" aria-label="{label}">'
         f'<defs><clipPath id="c"><rect width="{W}" height="{height}" rx="12"/></clipPath>'
-        f'<linearGradient id="f" x2="0" y2="1"><stop offset=".45" stop-color="{t["bg"]}" stop-opacity="0"/><stop offset="1" stop-color="{t["bg"]}"/></linearGradient>{defs}</defs>{style}'
+        f'<linearGradient id="f" x2="0" y2="1"><stop offset=".45" stop-color="{t["bg"]}" stop-opacity="0"/><stop offset="1" stop-color="{t["bg"]}"/></linearGradient>{defs}</defs>'
         f'<g clip-path="url(#c)"><rect width="{W}" height="{height}" fill="{t["bg"]}"/>'
         f'<g fill="none" opacity=".75"><path stroke="{t["line"]}" d="{fine}"/><path stroke="{t["strong"]}" d="{bold}"/></g>'
         f'<rect width="{W}" height="{height}" fill="url(#f)"/>{body}</g>'
@@ -120,70 +118,19 @@ def frange(start, stop, step):
         start += step
 
 
-# ---------- Portrait: the same characters and colours as components/AsciiPortrait.tsx ----------
-
-RAMP = " .:+*coxX#%@"
-clamp = lambda v: max(0.0, min(1.0, v))
-
-
-def portrait(t, dark, left, top, width):
-    data = json.loads((HERE / "data/portrait.json").read_text("utf8"))
-    cols, rows, cells, colors = data["cols"], data["rows"], data["cells"], data["colors"]
-    cell = width / cols
-    row_height = cell / data["ratio"]
-    size = cell / 0.6
-    used, lines = set(), []
-    for row in range(rows):
-        line = ""
-        for col in range(cols):
-            i = row * cols + col
-            if cells[i] == "0":
-                continue
-            light = (int(cells[i], 16) - 1) / 14
-            weight = 0.5 + 0.5 * (light if dark else 1 - light)
-            glyph = max(1, round(weight * (len(RAMP) - 1)))
-            # The page's soft edges: out at the bottom and at both sides.
-            fade = clamp((1 - (row + 0.5) / rows) / 0.26) * clamp(min(col + 0.5, cols - col - 0.5) / cols / 0.14)
-            alpha = (0.6 + 0.4 * glyph / (len(RAMP) - 1)) * fade
-            if alpha < 0.04:
-                continue
-            ink = [int(colors[i * 6 + k : i * 6 + k + 2], 16) for k in (0, 2, 4)]
-            luma = max(1, 0.299 * ink[0] + 0.587 * ink[1] + 0.114 * ink[2])
-            shift = max(0, 1 - luma / 120) * 70 if dark else min(0, 190 - luma)
-            gain = min(1, (120 + (luma - 120) * 0.45) / luma) if dark else 0.88
-            # Mixed with the page here, so no character needs its own opacity.
-            ink = [clamp((v + shift) * gain / 255) * 255 * alpha + p * (1 - alpha) for v, p in zip(ink, rgb(t["bg"]))]
-            color = "#" + "".join(f"{min(255, round(v / 6) * 6):02x}" for v in ink)
-            used.add(glyph)
-            line += f'<use href="#g{glyph}" x="{num((col + 0.5) * cell)}" fill="{color}" stroke="{color}"/>'
-        if line:
-            lines.append(f'<g transform="translate({num(left)} {num(top + (row + 0.5) * row_height)})"><g class="r" style="animation-delay:{row * 14}ms">{line}</g></g>')
-    # Centred on the middle of the lowercase letters, like textBaseline = "middle".
-    glyphs = "".join(f'<path id="g{g}" d="{MONO.path(RAMP[g], size, -size * 0.3, size * 0.3)}"/>' for g in sorted(used))
-    return glyphs, f'<g stroke-width="{num(cell * 0.09)}">{"".join(lines)}</g>', rows * row_height
-
-
-def hero(t, dark):
-    width, height, left = 480, 440, -34
-    face_top = height - width / 132 / 0.7 * 81 - 8
-    glyphs, face, _ = portrait(t, dark, left, face_top, width)
-    body = f'<circle cx="330" cy="230" r="230" fill="url(#s)"/>{face}'
-    x = 430
-    body += text(MONO, "Hi, I'm", 15, x, 60, t["second"]) + text(HEAD, "Anjula Nadeeshan", 46, x - 2, 108, t["fg"])
-    body += text(STRONG, "Full-Stack Developer and DevOps Enthusiast", 16, x, 142, t["accent"])
-    y = 188
+def intro(t, dark):
+    height, x = 290, 430
+    body = f'<circle cx="150" cy="145" r="300" fill="url(#s)"/>'
+    body += text(MONO, "Hi, I'm", 15, 34, 112, t["second"]) + text(HEAD, "Anjula Nadeeshan", 46, 32, 160, t["fg"])
+    body += text(STRONG, "Full-Stack Developer and DevOps Enthusiast", 16, 34, 194, t["accent"])
+    y = 48
     for i, (label, value) in enumerate(DETAILS):
         if i:
             body += f'<path stroke="{t["strong"]}" d="M{x} {y - 21.5}H848"/>'
         body += text(MONO, label, 12.5, x, y, t["second"]) + text(BODY, value, 14, x + 92, y, t["fg"])
         y += 34
-    defs = f'<radialGradient id="s"><stop stop-color="{PRIMARY}" stop-opacity="{".28" if dark else ".12"}"/><stop offset="1" stop-color="{PRIMARY}" stop-opacity="0"/></radialGradient>{glyphs}'
-    # Plays once and then rests, so the page has nothing to redraw. Without animation everything is simply visible.
-    style = (
-        "<style>@media (prefers-reduced-motion:no-preference){.r{animation:r .7s ease-out backwards}}"
-        "@keyframes r{0%{opacity:.35;transform:translateX(-10px)}}</style>"
-    )
-    return sheet(t, height, body, "Portrait of Anjula Nadeeshan drawn with text characters, next to a short profile", defs, style)
+    defs = f'<radialGradient id="s"><stop stop-color="{PRIMARY}" stop-opacity="{".28" if dark else ".12"}"/><stop offset="1" stop-color="{PRIMARY}" stop-opacity="0"/></radialGradient>'
+    return sheet(t, height, body, "Anjula Nadeeshan, Full-Stack Developer and DevOps Enthusiast", defs)
 
 
 def button(label, primary=False):
@@ -199,7 +146,7 @@ def button(label, primary=False):
 
 
 images = {
-    "profile": hero,
+    "intro": intro,
     "link-portfolio": button("View portfolio", True),
     "link-cv": button("Download CV"),
     "link-linkedin": button("LinkedIn"),
