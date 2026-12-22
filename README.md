@@ -1,37 +1,18 @@
-<!-- ===================== HEADER ===================== -->
+<!-- ===================== HEADER (images drawn by scripts/build.py) ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4f46e5,100:06b6d4&height=200&section=header&text=Anjula%20Nadeeshan&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Full-Stack%20Developer%20%E2%80%A2%20DevOps%20Enthusiast&descAlignY=58&descSize=18&animation=fadeIn" alt="header" />
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" /><img src="assets/hero-dark.svg" width="100%" alt="Hi, I'm Anjula Nadeeshan, Full-Stack Developer and DevOps Enthusiast. Computer Science undergraduate from Gampaha, Sri Lanka. Frontend: React, Next.js, TypeScript, Tailwind CSS. Backend: Node.js, Express, Laravel, PHP. DevOps: Docker, GitHub Actions, Linux, Netlify, Vercel. IEEE Computer Society Chairperson. Building SyncFlow and Loomora. Portrait drawn with text characters." /></picture>
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Computer+Science+Undergraduate+%F0%9F%8E%93;Building+full-stack+web+apps+%F0%9F%9A%80;React+%E2%80%A2+Next.js+%E2%80%A2+Node.js+%E2%80%A2+Laravel;Shipping+with+DevOps+in+mind+%E2%9A%99%EF%B8%8F;IEEE+CS+Chairperson+%F0%9F%A4%9D" alt="Typing SVG" />
-  </a>
+  <a href="https://www.anjulanadeeshan.me"><picture><source media="(prefers-color-scheme: light)" srcset="assets/button-portfolio-light.svg" /><img src="assets/button-portfolio-dark.svg" height="42" alt="View portfolio" /></picture></a>&nbsp;
+  <a href="https://anjulanadeeshan.me/cv/Anjula-Nadeeshan-CV.pdf"><picture><source media="(prefers-color-scheme: light)" srcset="assets/button-cv-light.svg" /><img src="assets/button-cv-dark.svg" height="42" alt="Download CV" /></picture></a>&nbsp;
+  <a href="https://linkedin.com/in/anjulanadeeshan"><picture><source media="(prefers-color-scheme: light)" srcset="assets/button-linkedin-light.svg" /><img src="assets/button-linkedin-dark.svg" height="42" alt="LinkedIn" /></picture></a>&nbsp;
+  <a href="mailto:anjulanadeeshan2002@gmail.com"><picture><source media="(prefers-color-scheme: light)" srcset="assets/button-email-light.svg" /><img src="assets/button-email-dark.svg" height="42" alt="Email" /></picture></a>
 </p>
 
 <p align="center">
-  <a href="https://www.anjulanadeeshan.me"><img src="https://img.shields.io/badge/Portfolio-anjulanadeeshan.me-4f46e5?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio" /></a>
-  <img src="https://komarev.com/ghpvc/?username=anjulanadeeshan&style=for-the-badge&color=06b6d4&label=Profile+Views" alt="Profile views" />
-  <img src="https://img.shields.io/badge/Based%20in-Gampaha%2C%20Sri%20Lanka-0f172a?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+  <img src="https://komarev.com/ghpvc/?username=anjulanadeeshan&style=flat-square&color=4f46e5&label=Profile+views" alt="Profile views" />
 </p>
-
----
-
-## 👨‍💻 About Me
-
-```js
-const anjula = {
-  role: "Full-Stack Developer",
-  education: "Computer Science Undergraduate",
-  location: "Gampaha, Sri Lanka 🇱🇰",
-  frontend: ["React", "Next.js", "TypeScript", "Tailwind CSS"],
-  backend: ["Node.js", "Express", "Laravel", "PHP"],
-  devops: ["Docker", "GitHub Actions", "Linux", "Netlify / Vercel"],
-  community: "IEEE Computer Society — Chairperson",
-  currentlyBuilding: ["SyncFlow (multi-tenant SaaS)", "Loomora (e-commerce)"],
-  funFact: "I ship 600+ contributions a year ☕",
-};
-```
 
 - 🔭 Building **production-style full-stack apps** — from responsive UIs to secure APIs and admin dashboards
 - 🌱 Leveling up in **DevOps, CI/CD and cloud deployments**
@@ -127,8 +108,4 @@ const anjula = {
 
 <p align="center">
   <img width="100%" src="https://ghchart.rshah.org/6366f1/anjulanadeeshan" alt="Contribution graph" />
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:4f46e5,100:0f172a&height=120&section=footer" alt="footer" />
 </p>
