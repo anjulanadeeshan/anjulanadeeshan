@@ -92,11 +92,3 @@
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=anjulanadeeshan&theme=tokyonight&hide_border=true&background=0f172a&ring=6366f1&fire=06b6d4&currStreakLabel=6366f1" alt="GitHub streak" />
 </p>
-
----
-
-## 🟪 Contribution Graph
-
-<p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/6366f1/anjulanadeeshan" alt="Contribution graph" />
-</p>
